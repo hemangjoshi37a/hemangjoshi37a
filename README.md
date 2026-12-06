@@ -51,19 +51,19 @@ it, and a decision that goes back to the machine or the market.
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/hemangjoshi37a/neon-grid"><img src="https://raw.githubusercontent.com/hemangjoshi37a/neon-grid/main/docs/og.png" alt="Neon-Grid" width="100%"></a><br>
-<b><a href="https://github.com/hemangjoshi37a/neon-grid">Neon-Grid</a></b> <img src="https://img.shields.io/github/stars/hemangjoshi37a/neon-grid?style=flat&label=%E2%98%85&color=3f86f2" alt="stars"><br>
+<b><a href="https://github.com/hemangjoshi37a/neon-grid">Neon-Grid</a></b><br>
 A complete look for Linux Cinnamon: colours from any wallpaper, frosted glass, bezier motion, from GRUB to the desktop.
 <a href="https://youtu.be/H0fQkE_bUsY">Watch the 1-minute tour</a>.
 </td>
 <td valign="top">
 
-**[AgentSync](https://github.com/hemangjoshi37a/AgentSync)** <img src="https://img.shields.io/github/stars/hemangjoshi37a/AgentSync?style=flat&label=%E2%98%85&color=3f86f2" alt="stars"><br>
+**[AgentSync](https://github.com/hemangjoshi37a/AgentSync)**<br>
 <sub>AnyDesk for Claude Code sessions: connect two sessions, local or remote, with consent and human control.</sub>
 
-**[claude-code-frontend-dev](https://github.com/hemangjoshi37a/claude-code-frontend-dev)** <img src="https://img.shields.io/github/stars/hemangjoshi37a/claude-code-frontend-dev?style=flat&label=%E2%98%85&color=3f86f2" alt="stars"><br>
+**[claude-code-frontend-dev](https://github.com/hemangjoshi37a/claude-code-frontend-dev)**<br>
 <sub>Visual testing plugin for Claude Code: the AI looks at your UI in a real browser.</sub>
 
-**[scroll_animated_webpages_skill](https://github.com/hemangjoshi37a/scroll_animated_webpages_skill)** <img src="https://img.shields.io/github/stars/hemangjoshi37a/scroll_animated_webpages_skill?style=flat&label=%E2%98%85&color=3f86f2" alt="stars"><br>
+**[scroll_animated_webpages_skill](https://github.com/hemangjoshi37a/scroll_animated_webpages_skill)**<br>
 <sub>Claude Code skill that builds scroll-animated websites end to end, checked in a real browser.</sub>
 
 **[Bing Desktop Wallpaper](https://github.com/hemangjoshi37a/cinnamon-spices-applets/tree/bing-wallpaper-gallery/bing-wallpaper%40starcross.dev)**<br>
@@ -72,7 +72,7 @@ A complete look for Linux Cinnamon: colours from any wallpaper, frosted glass, b
 **[victus-control](https://github.com/hemangjoshi37a/victus-control)**<br>
 <sub>Fan control and keyboard lighting for HP Victus and Omen laptops on Linux (fork).</sub>
 
-**[adScape](https://github.com/hemangjoshi37a/adScape)** <img src="https://img.shields.io/github/stars/hemangjoshi37a/adScape?style=flat&label=%E2%98%85&color=3f86f2" alt="stars"><br>
+**[adScape](https://github.com/hemangjoshi37a/adScape)**<br>
 <sub>Raspberry Pi based HUB75 LED matrix display management, fully open source.</sub>
 
 </td>
