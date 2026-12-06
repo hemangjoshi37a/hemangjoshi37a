@@ -67,7 +67,7 @@ A complete look for Linux Cinnamon: colours from any wallpaper, frosted glass, b
 <sub>Claude Code skill that builds scroll-animated websites end to end, checked in a real browser.</sub>
 
 **[Bing Desktop Wallpaper](https://github.com/hemangjoshi37a/cinnamon-spices-applets/tree/bing-wallpaper-gallery/bing-wallpaper%40starcross.dev)**<br>
-<sub>Cinnamon applet: gallery of earlier days with a live preview on the desktop. <a href="https://github.com/linuxmint/cinnamon-spices-applets/pull/9408">Offered to Linux Mint</a>.</sub>
+<sub>Cinnamon applet: gallery of earlier days with a live preview on the desktop.</sub>
 
 **[victus-control](https://github.com/hemangjoshi37a/victus-control)**<br>
 <sub>Fan control and keyboard lighting for HP Victus and Omen laptops on Linux (fork).</sub>
